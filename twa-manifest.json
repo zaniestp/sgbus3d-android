@@ -1,0 +1,52 @@
+{
+  "packageId": "io.github.zaniestp.sgbus3d",
+  "host": "zaniestp.github.io",
+  "name": "SG Bus Map",
+  "launcherName": "SGBus3D",
+  "display": "standalone",
+  "themeColor": "#0D2C6C",
+  "themeColorDark": "#000000",
+  "navigationColor": "#0D2C6C",
+  "navigationColorDark": "#000000",
+  "navigationDividerColor": "#000000",
+  "navigationDividerColorDark": "#000000",
+  "backgroundColor": "#FFFFFF",
+  "enableNotifications": true,
+  "startUrl": "/sg-bus-map/?source=twa",
+  "iconUrl": "https://zaniestp.github.io/sg-bus-map/icon-512.png",
+  "maskableIconUrl": "https://zaniestp.github.io/sg-bus-map/icon-maskable-512.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./android.keystore",
+    "alias": "sgbus3d"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://zaniestp.github.io/sg-bus-map/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://zaniestp.github.io/sg-bus-map/",
+  "minSdkVersion": 24,
+  "orientation": "default",
+  "fingerprints": [
+    {
+      "name": "sgbus3d (GitHub Actions)",
+      "value": "53:AE:EE:94:B7:58:90:43:6C:75:87:C7:4E:20:90:C9:F6:D0:8B:95:E4:A4:7D:FA:75:7A:D2:50:6B:DD:E5:E8"
+    }
+  ],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "protocolHandlers": [],
+  "fileHandlers": [],
+  "launchHandlerClientMode": "",
+  "displayOverride": [],
+  "appVersion": "1.0.0"
+}

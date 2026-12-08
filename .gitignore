@@ -1,0 +1,11 @@
+# build output
+build/
+app/build/
+.gradle/
+local.properties
+*.apk
+*.aab
+*.idx
+# never commit the signing key – it lives in GitHub Secrets (KEYSTORE_B64 / KEYSTORE_PASSWORD)
+*.keystore
+*.jks
